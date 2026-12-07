@@ -15,6 +15,12 @@ These outcomes are to be tested six weeks after the first test release.
 ## Scopes
 ### IN scope
 - Flashy and vibrant graphics. 
-    - This is meant to make maths more attractive to students, and to contrast with the black-and-white of most of maths. 
+    - This is meant to make maths more attractive to students, and to contrast with the black-and-white text of most of maths. 
+- Randomised questions made from format templates. 
+    - This allows practicing of certain formats and questions but with different numbers to help consolidate knowledge.
+- 
 
 ### OUT of scope
+- AI agentic capabilities
+    - The program is intended to be able to be tested and run under the detnsw wifi, which is extremely unfriendly for almost every AI application. 
+- 
