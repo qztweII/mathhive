@@ -1,7 +1,10 @@
 # Mathhive proposal
 
 ## Description
-This is a webapp aimed to make maths fun and easier to understand for students of year 10 and under. 
+This is a webapp aimed to make maths fun and easier to understand for students of year 10 and under. It is intended to be used in class to supplement the mathematics curriculum, aligning with the NESA mathematics curriculums of years 7-10. 
+
+## Research
+
 
 ## Statistics
 [Insert statistics]
@@ -14,13 +17,14 @@ These outcomes are to be tested six weeks after the first test release.
 
 ## Scopes
 ### IN scope
-- Flashy and vibrant graphics. 
-    - This is meant to make maths more attractive to students, and to contrast with the black-and-white text of most of maths. 
+- Saturated and vibrant graphics. 
+    - This is meant to make maths more attractive to students. This makes learning maths less serious and increase the appeal of learning. 
 - Randomised questions made from format templates. 
-    - This allows practicing of certain formats and questions but with different numbers to help consolidate knowledge.
-- 
+    - This allows practicing of certain formats and questions. Inserting different numbers into same questions helps consolidate the application of mathematical thinking. 
+- Logins and accounts
+    - This is for data collection and saving progress to the cloud. 
 
 ### OUT of scope
-- AI agentic capabilities
+- Any AI abilities
     - The program is intended to be able to be tested and run under the detnsw wifi, which is extremely unfriendly for almost every AI application. 
 - 
