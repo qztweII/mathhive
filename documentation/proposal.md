@@ -4,6 +4,17 @@
 This is a webapp aimed to make maths fun and easier to understand for students of stage 4 (years 7 and 8), specifically those who typically get less than 80% on examinations. It is designed to be compliant with the year 7 and 8 curriculum as a supplementary learning tool to be used in lessons. 
 
 ## Statistics and research
+### About the data
+The data collected was from a survey given to years 7-10. 
+
+It was then filtered so it only shows students of years 7-8 and typical assessment marks below 80%. 
+
+Beyond this point, 'students' refers to the aforementioned group. 
+
+### General enjoyment
+On a scale of 1-10, the average rating was approximately 3.42. There appears to be a correlation between maths ability and enjoyment. Those with less than 60% typical marks have an average enjoyment of 1.6, 60%-70% had 3.56 and 70%-80% had 3.72. 
+
+The reason for general enjoyment besides ability varies plenty, such as difficulties remembering 
 
 ### Areas students found hardest
 
@@ -67,8 +78,8 @@ Students have also mentioned the need for more teacher support, making maths eas
 </details>
 
 ## Success indicators
-1. The average favourability towards maths increases from the initial survey by at least 1 score
-2. The largest marks range in maths does not drop, and the final survey's graph has more left skewness (more responses in the higher than average ranges). 
+1. Those who used the webapp have on average at least 5% more marks on the next topic test than those who do not
+2. Those who used the webapp have on average at least 0.5 more points of enjoyment of maths than those who do not. 
 
 These outcomes are to be tested six weeks after the first test release. 
 
@@ -80,11 +91,11 @@ These outcomes are to be tested six weeks after the first test release.
     - This allows practicing of certain formats and questions. Inserting different numbers into same questions helps consolidate the application of mathematical thinking. This is to increase the ability of students and increase their normal marks range. 
 - Personalised learning pace
     - The webapp will check how well the student is doing on quizzes. It will affect how much detail the app will show and if the student would be allowed to skip steps to move faster. This is to accommodate for students who are not good at maths, but ensure it does not slow those who can do maths well. This is to prevent loss of engagement with those who are better are maths. 
-- Logins and accounts
-    - This is for data collection and saving progress to the cloud. Because all students would be in different stages of study and going at different speeds, this keeps student progress individual. 
 
 ### OUT of scope
 - Any AI abilities
     - This would increase explaination quality as it can answer questions, however the program is intended to be able to be tested and run under the detnsw wifi, which is extremely unfriendly for almost every AI application. 
 - Maths area recommendation algorithm
-    - Although this would further increase personalisation to make transitioning between maths areas easier, the student will need to voer every area in a particular order to meet curriculum requirements, so it is counterproductive to choose what the student needs to study when the order was already chosen. 
+    - Although this would further increase personalisation because it makes transitioning between learning areas easier, the student will need to study every area in a particular order to meet curriculum and scope and sequence requirements, so it is counterproductive to choose what the student needs to study when the order was already chosen. 
+- Login features
+    - Although this will allow saving progress so user account data can be used across devices, the difficulty of creating this feature outweighs the benefits. This is because personalisation would only be setting the personalised learning pace based on accuracy of questions answered and would require little time to be effective. 
