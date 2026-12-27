@@ -1,7 +1,18 @@
-# Mathhive proposal
-
+# Mathhive (proposal)
 ## Description
-This is a webapp aimed to make maths fun and easier to understand for students of stage 4 (years 7 and 8), specifically those who typically get less than 80% on examinations. It is designed to be compliant with the year 7 and 8 curriculum as a supplementary learning tool to be used in lessons. 
+This webapp explains the theoretical aspects of maths such as diagrams, graphs and formulas. Students will be able to click on different buttons or text to find details on why each part works. 
+
+The aim is to make maths fun and easier to understand for students of stage 4 (years 7 and 8), specifically those who typically get less than 80% on examinations.
+Content will be designed around the year 7 and 8 curriculum and is to be used as a supplementary learning tool in lessons. 
+
+The webapp is to run on all modern browsers. Mobile support will be used in case students use it on a mobile device, but it is designed mostly for laptop usage. 
+
+## The problem
+According to the data used from the survey, students struggle at maths and would also not enjoy maths. This is from causes such as maths is too hands-off and lessons move too quickly or material is insufficient, as well as the course overall being described as boring. This makes students struggle further in maths and further reducing their marks, which further reduces their enjoyment of maths, creating a downward spiral. 
+
+The webapp is designed to break that spiral and improve student maths abilities. The webapp is designed to be highly interactive in the theory section. This addresses the too hands-off problem because they will be able to directly interact with the formulas and diagrams, etc. 
+
+It will also have variable amounts of detail according to what the student would like, whether they look through. This allows them to pace themselves according to their learning speed in order to address how lessons are either 'too slow' or 'too fast'. However, this is limited by the overall lesson schedule defined by the maths scope and sequence and topics are to be finished before certain points. 
 
 ## Statistics and research
 ### About the data
@@ -14,7 +25,7 @@ Beyond this point, 'students' refers to the aforementioned group.
 ### General enjoyment
 On a scale of 1-10, the average rating was approximately 3.42. There appears to be a correlation between maths ability and enjoyment. Those with less than 60% typical marks have an average enjoyment of 1.6, 60%-70% had 3.56 and 70%-80% had 3.72. 
 
-The reason for general enjoyment besides ability varies plenty, such as difficulties remembering 
+The reason for general enjoyment besides ability varies plenty, such as difficulties remembering formulas, the subject being badly taught, whether teachers are teaching it wrongly or the material is not adaquate. Students have been suggesting these so they can make maths easier, and because of the correlation between enjoyment and mathematical ability, this would increase their enjoyment of the subject. 
 
 ### Areas students found hardest
 
@@ -27,7 +38,9 @@ This shows most of the year 7 and year 8 students are having trouble with mathem
 ### Areas students found easist
 
 ![What students found easiest](proposal%20images/easiest-maths-areas.png)
-The data is also somewhat contradictory beacuse what some students have answered as hard is what others have answered as easy, such as algebra, angles and fractions. This means webapp cannot focus on a few subjects and instead needs to cover math areas comprehensively. 
+The data is also somewhat contradictory beacuse what some students have answered as easy is what others have answered as difficult, such as algebra, angles and fractions. 
+
+This means the webapp must fall back to using primary school level maths to explain these concepts and cannot have any assumed knowledge in order to support those who found those topic difficult. It also means there needs to be a solution for those who do not struggle as much with it. 
 
 ---
 
@@ -81,21 +94,21 @@ Students have also mentioned the need for more teacher support, making maths eas
 1. Those who used the webapp have on average at least 5% more marks on the next topic test than those who do not
 2. Those who used the webapp have on average at least 0.5 more points of enjoyment of maths than those who do not. 
 
-These outcomes are to be tested six weeks after the first test release. 
+These outcomes are to be tested on the topic test at least six weeks after the first test release. Testers will be chosen at random; they will be chosen by class so that half the year will use the webapp and the other half continues normally. 
+
+Throughout the testing period, every two weeks, a survey about UX will be given out to help make the webapp more usable. 
 
 ## Scopes
 ### IN scope
 - Saturated and vibrant graphics. 
-    - This is meant to make maths more attractive to students, adding more colours and animations to the webapp. This makes learning maths less serious and increase the appeal of learning. This is because some students have found that it is difficult to engage with learning material. 
-- Randomised questions made from format templates. 
-    - This allows practicing of certain formats and questions. Inserting different numbers into same questions helps consolidate the application of mathematical thinking. This is to increase the ability of students and increase their normal marks range. 
+    - This is meant to make maths more attractive to students, adding more colours and animations to the webapp. This makes learning maths less serious and increase the appeal of learning. This is because some students have found that it is difficult to engage with learning material.  
 - Personalised learning pace
-    - The webapp will check how well the student is doing on quizzes. It will affect how much detail the app will show and if the student would be allowed to skip steps to move faster. This is to accommodate for students who are not good at maths, but ensure it does not slow those who can do maths well. This is to prevent loss of engagement with those who are better are maths. 
+    - 
+- Large amounts of clicking
+    - The webapp 
 
 ### OUT of scope
 - Any AI abilities
     - This would increase explaination quality as it can answer questions, however the program is intended to be able to be tested and run under the detnsw wifi, which is extremely unfriendly for almost every AI application. 
-- Maths area recommendation algorithm
-    - Although this would further increase personalisation because it makes transitioning between learning areas easier, the student will need to study every area in a particular order to meet curriculum and scope and sequence requirements, so it is counterproductive to choose what the student needs to study when the order was already chosen. 
-- Login features
-    - Although this will allow saving progress so user account data can be used across devices, the difficulty of creating this feature outweighs the benefits. This is because personalisation would only be setting the personalised learning pace based on accuracy of questions answered and would require little time to be effective. 
+- Any exercise questions
+    - This webapp is completely designed to show and explain concepts in maths. Any practice will be provided by the teacher. 
