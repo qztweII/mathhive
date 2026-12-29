@@ -2,8 +2,8 @@
 ## Description
 This webapp explains the theoretical aspects of maths such as diagrams, graphs and formulas. Students will be able to click on different buttons or text to find details on why each part works. 
 
-The aim is to make maths fun and easier to understand for students of stage 4 (years 7 and 8), specifically those who typically get less than 80% on examinations.
-Content will be designed around the year 7 and 8 curriculum and is to be used as a supplementary learning tool in lessons. 
+The aim is to make maths more enjoyable and easier to understand for students of stage 4 (years 7 and 8), specifically those who typically get less than 80% on examinations.
+Content will initially be designed around the year 7 and 8 curriculum and is to be used as a supplementary learning tool in lessons. 
 
 The webapp is to run on all modern browsers. Mobile support will be used in case students use it on a mobile device, but it is designed mostly for laptop usage. 
 
@@ -25,7 +25,9 @@ Beyond this point, 'students' refers to the aforementioned group.
 ### General enjoyment
 On a scale of 1-10, the average rating was approximately 3.42. There appears to be a correlation between maths ability and enjoyment. Those with less than 60% typical marks have an average enjoyment of 1.6, 60%-70% had 3.56 and 70%-80% had 3.72. 
 
-The reason for general enjoyment besides ability varies plenty, such as difficulties remembering formulas, the subject being badly taught, whether teachers are teaching it wrongly or the material is not adaquate. Students have been suggesting these so they can make maths easier, and because of the correlation between enjoyment and mathematical ability, this would increase their enjoyment of the subject. 
+The reason for general enjoyment besides ability varies plenty, such as difficulties remembering formulas, the subject being not interactive enough, mainly through the teacher, or the material is not adaquate.
+
+Students have been suggesting these so they can make maths easier, and because of the correlation between enjoyment and mathematical ability, this would increase their enjoyment of the subject. 
 
 ### Areas students found hardest
 
@@ -46,7 +48,7 @@ This means the webapp must fall back to using primary school level maths to expl
 
 ### Student struggles and suggestions
 
-Students have also mentioned the need for more teacher support, making maths easier to engage with, and better explanation of subjects. The webapp cannot completely subsitute a teacher, however, it can personalise learning and explain concepts in detail. The webapp should also associate maths with something appealing so engagement would increase. 
+Students have also mentioned the need for more teacher support, making maths easier to engage with, and better explanation of subjects. The webapp cannot completely subsitute a teacher, however, it can and explain concepts in detail. The webapp should also associate maths with something appealing so engagement would increase. 
 
 ---
 <details>
@@ -100,15 +102,15 @@ Throughout the testing period, every two weeks, a survey about UX will be given 
 
 ## Scopes
 ### IN scope
-- Saturated and vibrant graphics. 
+- Saturated and vibrant graphics
     - This is meant to make maths more attractive to students, adding more colours and animations to the webapp. This makes learning maths less serious and increase the appeal of learning. This is because some students have found that it is difficult to engage with learning material.  
-- Personalised learning pace
-    - 
-- Large amounts of clicking
-    - The webapp 
+- Variable detail amount when explaining formulas
+    - The amount of detail to be shown is for the student to choose, ranging from syllabus reference sheet to explaining why each term in a formula exists. This benefits those who just want a quick look or those who want a deep dive into why the concept works. This is to accomodate how quickly the student wants to go through maths. 
+- Discussion questions
+    - This is to encourage discussion between peers or for asking the teacher. It suggests questions that the student can ask and increase interactivity of the subject. This is to address students believing teachers are not teaching them properly. 
 
 ### OUT of scope
 - Any AI abilities
-    - This would increase explaination quality as it can answer questions, however the program is intended to be able to be tested and run under the detnsw wifi, which is extremely unfriendly for almost every AI application. 
+    - This would increase explaination quality as it can answer more questions, however the program is intended to be able to be tested and run under the detnsw wifi, that of which is extremely unfriendly for almost every AI application. 
 - Any exercise questions
-    - This webapp is completely designed to show and explain concepts in maths. Any practice will be provided by the teacher. 
+    - This webapp is completely designed to show and explain concepts in maths, and is not intended to replace the teacher. Any practice will be provided by the teacher as there is already a syllabus and textbook questions that provides the questions. 
