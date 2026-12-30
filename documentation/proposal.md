@@ -1,26 +1,31 @@
 # Mathhive (proposal)
 ## Description
-This webapp explains the theoretical aspects of maths such as diagrams, graphs and formulas. Students will be able to click on different buttons or text to find details on why each part works. 
+This webapp explains the theoretical aspects of maths such as diagrams, graphs and formulas. Students will be able to navigate through different formulas, clicking on terms gives more detail about it. Graphs and diagrams may also be available to interact with, if feasibility allows. 
 
-The aim is to make maths more enjoyable and easier to understand for students of stage 4 (years 7 and 8), specifically those who typically get less than 80% on examinations.
-Content will initially be designed around the year 7 and 8 curriculum and is to be used as a supplementary learning tool in lessons. 
+The aim is to make maths more enjoyable and easier to understand for students of stage 4 (years 7 and 8) who either struggle with concepts, need more review of material or need help with material engagement.
 
-The webapp is to run on all modern browsers. Mobile support will be used in case students use it on a mobile device, but it is designed mostly for laptop usage. 
+Content will initially be designed around the year 7 and 8 curriculum, covering topics such as linear relations, angles, percentage, geometry and graphs, and is to be used as a supplementary learning tool in lessons. 
+
+The webapp is to run on all modern browsers. It will have a laptop-first design because laptops are most likely to be used in the classroom. It will also have mobile support in case students use it outside of school. 
 
 ## The problem
-According to the data used from the survey, students struggle at maths and would also not enjoy maths. This is from causes such as maths is too hands-off and lessons move too quickly or material is insufficient, as well as the course overall being described as boring. This makes students struggle further in maths and further reducing their marks, which further reduces their enjoyment of maths, creating a downward spiral. 
+Students are unable to succeed at maths and enjoy maths because it is not interactive enough, and current resources are not being sufficient for many students. Current methods appear to be: some amount of information is given, whether through whiteboard examples or a presentation, the information which will be recorded in workbooks, then questions are given for parctice. 
 
-The webapp is designed to break that spiral and improve student maths abilities. The webapp is designed to be highly interactive in the theory section. This addresses the too hands-off problem because they will be able to directly interact with the formulas and diagrams, etc. 
+Since most of maths is take notes and doing exercises, interactivity decreases, causing students to enjoy maths much less, describing the subject as boring. Students have also described the theory resources to not be enough, meaning students will not know what methods to use and when to use them in tests. This means they will do worse in tests. 
 
-It will also have variable amounts of detail according to what the student would like, whether they look through. This allows them to pace themselves according to their learning speed in order to address how lessons are either 'too slow' or 'too fast'. However, this is limited by the overall lesson schedule defined by the maths scope and sequence and topics are to be finished before certain points. 
+According to the data used from the survey, there is a good correlation between maths enjoyment and success in maths, so solving them both at the same time is most effective. 
 
 ## Statistics and research
 ### About the data
-The data collected was from a survey given to years 7-10. 
+The data collected was from a survey given to years 7-10 between 11-15 December 2026
 
 It was then filtered so it only shows students of years 7-8 and typical assessment marks below 80%. 
 
-Beyond this point, 'students' refers to the aforementioned group. 
+It omits those who typically score above 80% because the program is aimed to support students who are not doing as well in maths because they do not thrive in the current method of teaching. 
+
+Years 9-10 were omitted because topics they learn are more difficult to learn, teach and program. Omitting them frees up more time to focus on ensuring the quality of the year 7-8 section. 
+
+Beyond this point, 'students' refers to the aforementioned years 7-8 with less than 80% typical marks group. 
 
 ### General enjoyment
 On a scale of 1-10, the average rating was approximately 3.42. There appears to be a correlation between maths ability and enjoyment. Those with less than 60% typical marks have an average enjoyment of 1.6, 60%-70% had 3.56 and 70%-80% had 3.72. 
@@ -48,7 +53,13 @@ This means the webapp must fall back to using primary school level maths to expl
 
 ### Student struggles and suggestions
 
-Students have also mentioned the need for more teacher support, making maths easier to engage with, and better explanation of subjects. The webapp cannot completely subsitute a teacher, however, it can and explain concepts in detail. The webapp should also associate maths with something appealing so engagement would increase. 
+Majority of the students have mentioned something about the following: the need for more detailed and more resources, better teacher support and increasing the interactivity of maths, and more practice. 
+
+The webapp would be able to explain concepts in as much detail as the student wants. The variable amount of detail is because the student will need to click a large amount of times on parts of formulas or to interact with diagrams as to increase the app's interactivity. 
+
+Practice questions by the webapp will be limited because the app is not intended to replace lessons. Questions from textbooks are already provided and this will provide the practice. However, the webapp will include simple questions to show the application of its topic. 
+
+The webapp would also display a few discussion questions to suggest what students should ask teachers to make maths more interactive between peers and to partially increase teacher support when directly asked to the teacher and increase communication. 
 
 ---
 <details>
@@ -93,8 +104,8 @@ Students have also mentioned the need for more teacher support, making maths eas
 </details>
 
 ## Success indicators
-1. Those who used the webapp have on average at least 5% more marks on the next topic test than those who do not
-2. Those who used the webapp have on average at least 0.5 more points of enjoyment of maths than those who do not. 
+1. Those who used the webapp have on average at least 5% more on the next topic test than those who do not
+2. Those who used the webapp have on average at least 0.5 more points of enjoyment of maths on the same scale given before than those who do not. 
 
 These outcomes are to be tested on the topic test at least six weeks after the first test release. Testers will be chosen at random; they will be chosen by class so that half the year will use the webapp and the other half continues normally. 
 
