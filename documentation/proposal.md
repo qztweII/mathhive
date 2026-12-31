@@ -1,5 +1,7 @@
 # Mathhive (proposal)
 ## Description
+Mathhive is a website that explains concepts of maths, initially for year 7 and 8, 
+
 This webapp explains the theoretical aspects of maths such as diagrams, graphs and formulas. Students will be able to navigate through different formulas, clicking on terms gives more detail about it. Graphs and diagrams may also be available to interact with, if feasibility allows. 
 
 The aim is to make maths more enjoyable and easier to understand for students of stage 4 (years 7 and 8) who either struggle with concepts, need more review of material or need help with material engagement.
@@ -9,9 +11,9 @@ Content will initially be designed around the year 7 and 8 curriculum, covering 
 The webapp is to run on all modern browsers. It will have a laptop-first design because laptops are most likely to be used in the classroom. It will also have mobile support in case students use it outside of school. 
 
 ## The problem
-Students are unable to succeed at maths and enjoy maths because it is not interactive enough, and current resources are not being sufficient for many students. Current methods appear to be: some amount of information is given, whether through whiteboard examples or a presentation, the information which will be recorded in workbooks, then questions are given for parctice. 
+Students are unable to succeed at maths and enjoy maths because it is not interactive enough, and current resources are not being taught well enough for many students. Current methods appear to be: some amount of information is given, whether through whiteboard examples or a presentation, the information which will be recorded in workbooks, then questions are given for parctice. 
 
-Since most of maths is take notes and doing exercises, interactivity decreases, causing students to enjoy maths much less, describing the subject as boring. Students have also described the theory resources to not be enough, meaning students will not know what methods to use and when to use them in tests. This means they will do worse in tests. 
+Since most of maths is take notes and doing exercises, interactivity decreases, causing students to enjoy maths much less, describing the subject as boring. Students have also described because of this method, meaning students will not know what methods to use and when to use them in tests. This means they will do worse in tests. 
 
 According to the data used from the survey, there is a good correlation between maths enjoyment and success in maths, so solving them both at the same time is most effective. 
 
@@ -107,18 +109,18 @@ The webapp would also display a few discussion questions to suggest what student
 1. Those who used the webapp have on average at least 5% more on the next topic test than those who do not
 2. Those who used the webapp have on average at least 0.5 more points of enjoyment of maths on the same scale given before than those who do not. 
 
-These outcomes are to be tested on the topic test at least six weeks after the first test release. Testers will be chosen at random; they will be chosen by class so that half the year will use the webapp and the other half continues normally. 
+These outcomes are to be tested on year 7 and year 8 topic test, where the results will be compared between testers and non-testers. Three classes from each year will be given the program to test, the other classes will do maths as normal.  
 
-Throughout the testing period, every two weeks, a survey about UX will be given out to help make the webapp more usable. 
+Throughout the testing period, every week a survey will be given out to make adjustments to the UI. 
 
 ## Scopes
 ### IN scope
-- Saturated and vibrant graphics
-    - This is meant to make maths more attractive to students, adding more colours and animations to the webapp. This makes learning maths less serious and increase the appeal of learning. This is because some students have found that it is difficult to engage with learning material.  
+- Interactable text
+    - The student is able to click on terms in formulas to explain the individual parts. This is to turn maths into a more interactable subject. 
 - Variable detail amount when explaining formulas
-    - The amount of detail to be shown is for the student to choose, ranging from syllabus reference sheet to explaining why each term in a formula exists. This benefits those who just want a quick look or those who want a deep dive into why the concept works. This is to accomodate how quickly the student wants to go through maths. 
+    - The amount of detail to be shown is for the student to choose, ranging from syllabus reference sheet to explaining why each term in a formula exists. This benefits those who need more detail from the material. 
 - Discussion questions
-    - This is to encourage discussion between peers or for asking the teacher. It suggests questions that the student can ask and increase interactivity of the subject. This is to address students believing teachers are not teaching them properly. 
+    - This is to encourage discussion between peers or for asking the teacher. It suggests questions that the student can ask and increase interactivity of the subject. 
 
 ### OUT of scope
 - Any AI abilities
